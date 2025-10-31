@@ -50,6 +50,7 @@ Error in console:
 <img width="572" height="319" alt="image" src="https://github.com/user-attachments/assets/047455c9-4255-4592-819b-e656d05b7e23" />
 
 6.Load from savegame.
+
 <img width="627" height="339" alt="image" src="https://github.com/user-attachments/assets/a8b4998f-6808-4d18-b563-9feaa588f8ee" />
 
 
