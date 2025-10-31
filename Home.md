@@ -28,7 +28,8 @@ Deserialization: Call the Tree's `ResetTree()` function to reset and deserialize
 
 ## 5.A complete project example.
 First, create a variable of type UAnyShapedTree (named Tree; it appears as AnyShapedTree type in Blueprints) inside a class, and assign a value to it in Blueprints (as shown in the image below).
-<img width="1544" height="811" alt="781e8e4a5fb1f814e899f36c351d58a2" src="https://github.com/user-attachments/assets/1e83b37e-f8f8-40e2-b496-57c106de54c6" />
+![compresskaru_781e8e4a5fb1f814e899f36c351d58a2_1920x1080](https://github.com/user-attachments/assets/dfd84da2-662e-46a4-b6c4-458e4f5e18c7)
+
 
 
 
