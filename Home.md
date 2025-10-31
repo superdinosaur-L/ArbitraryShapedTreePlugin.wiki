@@ -39,6 +39,12 @@ Deserialization: Call the Tree's `ResetTree()` function to reset and deserialize
 LHCode:
 ![compresskaru_3a394ae22f70f618251d658e54d13e27_1920x1080](https://github.com/user-attachments/assets/43353acb-6dcf-49dc-a9fd-dcdc0890916c)
 
+If you change "020" to "02", it will automatically detect the issue and report an error, as illustrated in the image below.
+Error in Blueprint:
+<img width="1223" height="49" alt="image" src="https://github.com/user-attachments/assets/ae8bfc27-b215-47e0-b6c2-e50af348e001" />
+
+Error in console:
+<img width="1805" height="190" alt="image" src="https://github.com/user-attachments/assets/6410b143-968c-4329-882c-0e5192175be1" />
 
 
 
