@@ -47,6 +47,7 @@ Error in console:
 <img width="1805" height="190" alt="image" src="https://github.com/user-attachments/assets/6410b143-968c-4329-882c-0e5192175be1" />
 
 5.Save to savegame (or save to archive).
+
 <img width="572" height="319" alt="image" src="https://github.com/user-attachments/assets/047455c9-4255-4592-819b-e656d05b7e23" />
 
 6.Load from savegame.
