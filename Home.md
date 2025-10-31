@@ -26,7 +26,7 @@ Welcome to the ArbitraryShapedTreePlugin wiki!
 Serialization: Get the `AlreadyRecorded` array from the Tree variable and save it directly— all your data is contained within this array.
 Deserialization: Call the Tree's `ResetTree()` function to reset and deserialize the tree. Simply pass it an array of type `FTreeNodeDescription` (the elements of the `AlreadyRecorded` array are of this type).
 
-## 5.A complete project example.
+## 5.A complete example demonstrating the basic functionality.
 1. First, create a variable of type UAnyShapedTree (named `Tree`; it appears as AnyShapedTree type in Blueprints) inside a class, and assign a value to it in Blueprints (as shown in the image below).
 ![compresskaru_781e8e4a5fb1f814e899f36c351d58a2_1920x1080](https://github.com/user-attachments/assets/dfd84da2-662e-46a4-b6c4-458e4f5e18c7)
 
@@ -46,11 +46,16 @@ Error in Blueprint:
 Error in console:
 <img width="1805" height="190" alt="image" src="https://github.com/user-attachments/assets/6410b143-968c-4329-882c-0e5192175be1" />
 
+5.Save to savegame (or save to archive).
+<img width="572" height="319" alt="image" src="https://github.com/user-attachments/assets/047455c9-4255-4592-819b-e656d05b7e23" />
+
+6.Load from savegame.
+<img width="627" height="339" alt="image" src="https://github.com/user-attachments/assets/a8b4998f-6808-4d18-b563-9feaa588f8ee" />
 
 
 
 
 
-For additional APIs, see  
+For additional APIs,Such as For example, adding custom data and filtering nodes based on specific conditions, see  
 `Source/ArbitraryShapedTreePlugin/Public/AnyShapedTree.h` and  
 `Source/ArbitraryShapedTreePlugin/Public/AnyShapedTreeNode.h`.
