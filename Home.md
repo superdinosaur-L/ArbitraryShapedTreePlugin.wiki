@@ -35,7 +35,8 @@ Deserialization: Call the Tree's `ResetTree()` function to reset and deserialize
 
 3. Third, call the ProcessInformAuto function on all TreeNode instances that you want to include in the tree construction. They will then automatically build a complete tree and notify you if any duplicate LHCode values are detected.
 <img width="1257" height="617" alt="db698e305b56ca5b498b508cf411db8f" src="https://github.com/user-attachments/assets/82c41fc9-ef19-461d-ae25-1a7d51817850" />
-![compresskaru_3a394ae22f70f618251d658e54d13e27_1920x1080](https://github.com/user-attachments/assets/a74f6283-a99f-4a3d-b6b4-90d399c9ce5a)
+![compresskaru_3a394ae22f70f618251d658e54d13e27_1920x1080](https://github.com/user-attachments/assets/cf92529b-31b5-4747-a7d6-f61106bd0df2)
+
 
 
 
