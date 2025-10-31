@@ -27,9 +27,15 @@ Serialization: Get the `AlreadyRecorded` array from the Tree variable and save i
 Deserialization: Call the Tree's `ResetTree()` function to reset and deserialize the tree. Simply pass it an array of type `FTreeNodeDescription` (the elements of the `AlreadyRecorded` array are of this type).
 
 ## 5.A complete project example.
-First, create a variable of type UAnyShapedTree (named Tree; it appears as AnyShapedTree type in Blueprints) inside a class, and assign a value to it in Blueprints (as shown in the image below).
+1. First, create a variable of type UAnyShapedTree (named `Tree`; it appears as AnyShapedTree type in Blueprints) inside a class, and assign a value to it in Blueprints (as shown in the image below).
 ![compresskaru_781e8e4a5fb1f814e899f36c351d58a2_1920x1080](https://github.com/user-attachments/assets/dfd84da2-662e-46a4-b6c4-458e4f5e18c7)
 
+2. Second, create a variable of type AnyShapedTreeNode (named `TreeNode`) in the Blueprint where you need it, assign a value to it, and initialize its LHCode.
+![compresskaru_e525c96b327058537592370bf5b59e78_1920x1080](https://github.com/user-attachments/assets/8c5c48e9-f048-46e7-982a-4bfde1899d2a)
+
+3. Third, call the ProcessInformAuto function on all TreeNode instances that you want to include in the tree construction. They will then automatically build a complete tree and notify you if any duplicate LHCode values are detected.
+<img width="1257" height="617" alt="db698e305b56ca5b498b508cf411db8f" src="https://github.com/user-attachments/assets/82c41fc9-ef19-461d-ae25-1a7d51817850" />
+![compresskaru_3a394ae22f70f618251d658e54d13e27_1920x1080](https://github.com/user-attachments/assets/ac42e81f-4bc9-4dd6-a762-769b89c4fcec)
 
 
 
