@@ -61,3 +61,6 @@ Error in console:
 For additional APIs,Such as For example, adding custom data and filtering nodes based on specific conditions, see  
 `Source/ArbitraryShapedTreePlugin/Public/AnyShapedTree.h` and  
 `Source/ArbitraryShapedTreePlugin/Public/AnyShapedTreeNode.h`.
+
+Unreal® Engine and its logo are trademarks of Epic Games, Inc.
+Screenshots in this wiki are edited to remove trademarked elements and are provided for educational purposes only.
