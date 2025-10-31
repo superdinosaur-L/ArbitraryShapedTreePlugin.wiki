@@ -10,7 +10,8 @@ Welcome to the ArbitraryShapedTreePlugin wiki!
 
 ## 2. Quick Start
 - Open any Blueprint.
-- Create a `Tree` and `TreeNode` object.
+- Create a Create a variable of type UAnyShapedTree, for example, `Tree`.
+ and A variable of type UAnyShapedTreeNode, for example, `TreeNode` object.
 - Assign an `LHCode` value to each `TreeNode`.
 - Call the `ProcessInformAuto` function on the node to build the tree automatically.
 
@@ -20,6 +21,10 @@ Welcome to the ArbitraryShapedTreePlugin wiki!
 | `ProcessInformAuto` | Adds / processes a node. |
 | `UAnyShapedTree::ResetTree` | Rebuilds the entire tree. |
 | `UAnyShapedTree::GetAllActivatedChildrenStruct` | Returns all activated child nodes (excluding the built-in root). |
+
+## 4. Serialization and Deserialization
+Serialization: Get the `AlreadyRecorded` array from the Tree variable and save it directly— all your data is contained within this array.
+Deserialization: Call the Tree's `ResetTree()` function to reset and deserialize the tree. Simply pass it an array of type `FTreeNodeDescription` (the elements of the `AlreadyRecorded` array are of this type).
 
 For additional APIs, see  
 `Source/ArbitraryShapedTreePlugin/Public/AnyShapedTree.h` and  
